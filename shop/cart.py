@@ -15,7 +15,6 @@ class Cart:
 
     def total(self):
         subtotal = sum(self._subtotals.values())
-        subtotal -= subtotal * self._discount / 100
         return subtotal * (100 - self._discount) / 100
 
     def apply_discount(self, percent):
